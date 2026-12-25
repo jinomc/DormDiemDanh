@@ -9,7 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
-      - run: unzip -o DormDiemDanh.zip && mvn -B -f DormDiemDanh/pom.xml package
+      - run: unzip -o "DormDiemDanh (1).zip" && mvn -B -f DormDiemDanh/pom.xml package
       - uses: actions/upload-artifact@v4
         with:
           name: DormDiemDanh-jar
